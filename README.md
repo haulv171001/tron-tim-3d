@@ -101,12 +101,6 @@ Before the hunt starts, each seeker picks a **villain**. Every villain has a *se
 - **Audio:** all sound effects and background music are synthesized in code.
 - **Testing:** unit tests for game rules and maps, plus an end-to-end test where a real server and bots play full rounds, including reconnects.
 
-## 🙏 Credits
-
-- 3D models: [Kenney](https://kenney.nl) asset packs (CC0)
-- Font: [Baloo 2](https://fonts.google.com/specimen/Baloo+2) by Ek Type (SIL Open Font License)
-- Everything else (maps, villains, UI, sound and music): made for this project
-
 ---
 
 <p align="center"><sub>© haulv171001 · All rights reserved. Screenshots and artwork may not be reused without permission.</sub></p>
