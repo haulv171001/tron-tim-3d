@@ -30,9 +30,35 @@ One player creates a room and shares a 4-character code (or an invite link) with
 - **Sneak or run:** running and jumping make footstep sounds that everyone nearby can hear. Walk slowly to stay silent, crouch behind jars and fences, or crawl into bushes and haystacks to disappear.
 - **House rules:** the host picks the map, the number of seekers (1–3), hide / seek time, how the seeker is chosen, and can turn villain skills on or off.
 
-<p align="center">
-  <img src="images/gameplay.png" alt="In-game screenshot: the pool party map" width="85%" />
-</p>
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/screens/pho_hoi.jpg" alt="Ông Kẹ hunting in the old town of Phố Hội" /><br/><sub>Ông Kẹ on the hunt in <b>Phố Hội</b></sub></td>
+    <td width="50%"><img src="images/screens/be_boi.jpg" alt="Pool party map" /><br/><sub>Pool party at <b>Tiệc bể bơi</b></sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/screens/tram_khong_gian.jpg" alt="Kỵ Sĩ Lam on the space station" /><br/><sub>Kỵ Sĩ Lam next to the reactor of <b>Trạm Không Gian</b></sub></td>
+    <td><img src="images/screens/thanh_pho_noi.jpg" alt="Kỹ Sư Cú launching a drone in the floating city" /><br/><sub>Kỹ Sư Cú launching a drone over <b>Thành phố nổi</b></sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/screens/nhat_nguyet.jpg" alt="Bù Nhìn in the temple courtyard" /><br/><sub>Bù Nhìn in the courtyard of <b>Đền Nhật Nguyệt</b></sub></td>
+    <td><img src="images/screens/van_phong.jpg" alt="The abandoned office maze" /><br/><sub>The endless yellow halls of <b>Văn Phòng Bỏ Hoang</b></sub></td>
+  </tr>
+</table>
+
+### Menu & lobby
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/screens/menu.jpg" alt="Main menu" /><br/><sub>Main menu: create a room or join one with a code</sub></td>
+    <td width="50%"><img src="images/screens/lobby.jpg" alt="Lobby stage with 10 players" /><br/><sub>The lobby stage with a full room of 10 players</sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/screens/map_picker.jpg" alt="Map picker" /><br/><sub>The host picks a map (or lets fate decide)</sub></td>
+    <td><img src="images/screens/character_picker.jpg" alt="Character picker" /><br/><sub>24 blocky characters to choose from</sub></td>
+  </tr>
+</table>
 
 ## 👹 Villains
 
@@ -57,6 +83,11 @@ Before the hunt starts, each seeker picks a **villain**. Every villain has a *se
 | **Kỹ Sư Cú** (the Owl Engineer) | *Drone* — flies a free-roaming drone with a searchlight | *Owl strike* — an owl that chases and stuns the nearest hider |
 | **Kỵ Sĩ Lam** (the Blue Knight) | *Clone* — a patrolling clone with a blue vision cone; press again to teleport to it | *Dash* — lunges 8 m and grabs anyone on the way |
 | **Quỷ Sói** (the Werewolf) | *Red eye* — reveals hiders within 18 m | *Gallop* — drops to all fours and runs 1.8× faster |
+
+<p align="center">
+  <img src="images/screens/villain_picker.jpg" alt="Villain picker shown to the seeker during the hide phase" width="85%" /><br/>
+  <sub>The seeker picks a villain while everyone else is hiding</sub>
+</p>
 
 ## 🗺️ Maps
 
