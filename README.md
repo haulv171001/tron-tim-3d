@@ -60,7 +60,7 @@ Before the hunt starts, each seeker picks a **villain**. Every villain has a *se
 
 ## 🗺️ Maps
 
-11 hand-built maps, from a Vietnamese old town to a space station and a floating city. Several have their own mechanics: rising tides, ziplines, teleport gates, rotating stone doors, a rolling boulder, a solar eclipse that plunges the map into darkness, and an office maze with flickering lights.
+10 hand-built maps, from a Vietnamese old town to a space station and a floating city. Several have their own mechanics: rising tides, ziplines, teleport gates, rotating stone doors, a rolling boulder, a solar eclipse that plunges the map into darkness, and an office maze with flickering lights.
 
 <table>
   <tr>
@@ -80,7 +80,7 @@ Before the hunt starts, each seeker picks a **villain**. Every villain has a *se
   </tr>
   <tr>
     <td align="center"><img src="images/maps/van_phong_bo_hoang.png" /><br/><b>Văn Phòng Bỏ Hoang</b><br/><sub>Abandoned office maze</sub></td>
-    <td align="center"><img src="images/maps/khu_pho.png" /><br/><b>Khu phố</b><br/><sub>Suburban neighbourhood</sub></td>
+    <td></td>
     <td></td>
   </tr>
 </table>
